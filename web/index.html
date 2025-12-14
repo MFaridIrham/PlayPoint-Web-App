@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PlayPoint Rental</title>
+    
+    <!-- 1. Ambil Font Keren (Poppins) dari Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- 2. Ambil Ikon Keren (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* --- RESET & DASAR --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f0f2f5; color: #333; }
+
+        /* --- SIDEBAR & CONTENT LAYOUT --- */
+        .container { display: flex; min-height: 100vh; }
+        
+        /* Sidebar Kiri */
+        .sidebar {
+            width: 250px;
+            background: linear-gradient(180deg, #2c3e50, #000000);
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .brand { font-size: 24px; font-weight: bold; margin-bottom: 40px; text-align: center; letter-spacing: 1px; }
+        .brand i { color: #e74c3c; } /* Warna Merah Joystick */
+        
+        .menu a {
+            display: block;
+            padding: 15px;
+            color: #bdc3c7;
+            text-decoration: none;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .menu a:hover, .menu a.active {
+            background-color: rgba(255,255,255,0.1);
+            color: white;
+            transform: translateX(5px);
+        }
+        .menu i { width: 30px; }
+
+        /* Area Konten Utama */
+        .main-content { flex: 1; padding: 30px; }
+        
+        /* Header Atas */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .welcome h1 { font-size: 28px; font-weight: 600; }
+        .welcome p { color: #777; }
+        
+        .date-time {
+            text-align: right;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        /* --- DASHBOARD CARDS (KOTAK MENU) --- */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: #333;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 180px;
+        }
+
+        /* Efek Hover Keren */
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .card-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        .card h3 { font-size: 20px; margin-bottom: 5px; }
+        .card p { color: #777; font-size: 14px; }
+        .card-arrow { align-self: flex-end; color: #ccc; }
+
+        /* Warna-warni Card */
+        .c-blue .card-icon { background: #e3f2fd; color: #2196f3; }
+        .c-purple .card-icon { background: #f3e5f5; color: #9c27b0; }
+        .c-green .card-icon { background: #e8f5e9; color: #4caf50; }
+        .c-orange .card-icon { background: #fff3e0; color: #ff9800; }
+
+        /* Tombol Quick Action Besar */
+        .hero-action {
+            background: linear-gradient(90deg, #2980b9, #2c3e50);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 10px 20px rgba(41, 128, 185, 0.3);
+        }
+        .hero-btn {
+            background: white;
+            color: #2980b9;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .hero-btn:hover { background: #f1f1f1; transform: scale(1.05); }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="brand">
+                <i class="fas fa-gamepad"></i> PLAYPOINT
+            </div>
+            <div class="menu">
+                <a href="#" class="active"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="data_pelanggan.jsp"><i class="fas fa-users"></i> Pelanggan</a>
+                <a href="data_item.jsp"><i class="fas fa-box-open"></i> Inventory Barang</a>
+                <a href="data_transaksi.jsp"><i class="fas fa-history"></i> Riwayat Transaksi</a>
+                <a href="logout.jsp" style="margin-top: 20px; background-color: rgba(231, 76, 60, 0.2); color: #e74c3c;">
+        <i class="fas fa-sign-out-alt"></i> Logout Keluar
+    </a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <div class="welcome">
+                    <h1 id="greeting">Selamat Datang, Admin!</h1>
+                    <p>Kelola rental konsol dan game dengan mudah.</p>
+                </div>
+                <div class="date-time" id="clock">
+                    --:--:--
+                </div>
+            </div>
+
+            <!-- Hero Section (Tombol Cepat) -->
+            <div class="hero-action">
+                <div>
+                    <h2>Ada Pelanggan Baru?</h2>
+                    <p>Segera buat transaksi penyewaan sekarang.</p>
+                </div>
+                <a href="input_transaksi.jsp" class="hero-btn">+ Transaksi Baru</a>
+            </div>
+
+            <!-- Dashboard Menu Grid -->
+            <div class="cards-grid">
+                
+                <!-- Card 1: Pelanggan -->
+                <a href="data_pelanggan.jsp" class="card c-blue">
+                    <div class="card-icon"><i class="fas fa-user-friends"></i></div>
+                    <div>
+                        <h3>Data Pelanggan</h3>
+                        <p>Kelola database member rental.</p>
+                    </div>
+                    <i class="fas fa-arrow-right card-arrow"></i>
+                </a>
+
+                <!-- Card 2: Barang -->
+                <a href="data_item.jsp" class="card c-purple">
+                    <div class="card-icon"><i class="fas fa-gamepad"></i></div>
+                    <div>
+                        <h3>Data Barang</h3>
+                        <p>PS5, Xbox, Nintendo & Kaset Game.</p>
+                    </div>
+                    <i class="fas fa-arrow-right card-arrow"></i>
+                </a>
+
+                <!-- Card 3: Transaksi -->
+                <a href="data_transaksi.jsp" class="card c-green">
+                    <div class="card-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <div>
+                        <h3>Laporan Transaksi</h3>
+                        <p>Cek pendapatan dan pengembalian.</p>
+                    </div>
+                    <i class="fas fa-arrow-right card-arrow"></i>
+                </a>
+
+                <!-- Card 4: Input Cepat Barang -->
+                <a href="input_item.jsp" class="card c-orange">
+                    <div class="card-icon"><i class="fas fa-plus-circle"></i></div>
+                    <div>
+                        <h3>Tambah Stok</h3>
+                        <p>Input unit konsol atau game baru.</p>
+                    </div>
+                    <i class="fas fa-arrow-right card-arrow"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Jam Digital & Sapaan -->
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            const dateString = now.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            
+            document.getElementById('clock').innerHTML = dateString + ' | ' + timeString;
+
+            // Update Sapaan (Pagi/Siang/Sore/Malam)
+            const hour = now.getHours();
+            let greet = "Selamat Pagi,";
+            if(hour >= 11 && hour < 15) greet = "Selamat Siang,";
+            else if(hour >= 15 && hour < 18) greet = "Selamat Sore,";
+            else if(hour >= 18) greet = "Selamat Malam,";
+
+            document.getElementById('greeting').innerText = greet + " Admin!";
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+
+</body>
+</html>
