@@ -1,17 +1,17 @@
 package com.playpoint.model;
 
-public class GameItem {
-    private int id;
+// Menambahkan 'extends BaseEntity' = Menerapkan Inheritance
+public class GameItem extends BaseEntity {
+    // atribut 'id' SUDAH DIHAPUS karena sudah dapet warisan dari BaseEntity
     private String namaItem;
-    private String jenis;      // Isinya 'Console' atau 'Game'
-    private double hargaSewa;  // Harga per hari
-    private String status;     // 'Tersedia' atau 'Disewa'
+    private String jenis;      
+    private double hargaSewa;  
+    private String status;     
 
     public GameItem() {}
 
-    // Getter dan Setter
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    // Getter dan Setter untuk atribut spesifik saja
+    // (getId dan setId tidak perlu ditulis lagi)
 
     public String getNamaItem() { return namaItem; }
     public void setNamaItem(String namaItem) { this.namaItem = namaItem; }

@@ -1,15 +1,18 @@
 package com.playpoint.data;
 
+import com.playpoint.interfaces.DataAccess; // Import Interface Abstraksi
 import com.playpoint.model.Pelanggan;
 import com.playpoint.util.Koneksi;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class DatabasePelanggan {
+// MENERAPKAN ABSTRAKSI: Class ini berjanji mematuhi kontrak DataAccess
+public class DatabasePelanggan implements DataAccess<Pelanggan> {
     
-    // Method untuk mengambil semua data pelanggan dari MySQL
-    public List<Pelanggan> getAllPelanggan() {
+    // Method ini WAJIB bernama 'getAll' karena override dari Interface
+    @Override
+    public List<Pelanggan> getAll() {
         List<Pelanggan> list = new ArrayList<>();
         String query = "SELECT * FROM pelanggan";
         
@@ -30,8 +33,10 @@ public class DatabasePelanggan {
             System.err.println("Error ambil data: " + e.getMessage());
         }
         return list;
-       
     }
+
+    // --- Method di bawah ini TETAP SAMA (Tidak ada perubahan) ---
+
     // Method untuk menambah data ke database
     public void tambahPelanggan(Pelanggan p) {
         String query = "INSERT INTO pelanggan (nama, no_hp, alamat) VALUES (?, ?, ?)";
@@ -49,8 +54,8 @@ public class DatabasePelanggan {
         } catch (Exception e) {
             System.err.println("Gagal Tambah Data: " + e.getMessage());
         }
-        
     }
+
     // Method untuk menghapus data berdasarkan ID
     public void hapusPelanggan(int id) {
         String query = "DELETE FROM pelanggan WHERE id = ?";
@@ -65,6 +70,7 @@ public class DatabasePelanggan {
             System.err.println("Gagal Hapus Data: " + e.getMessage());
         }
     }
+
     // 1. Method untuk mengambil 1 data pelanggan berdasarkan ID (Buat ngisi form edit)
     public Pelanggan getPelangganById(int id) {
         Pelanggan p = null;
@@ -108,4 +114,3 @@ public class DatabasePelanggan {
         }
     }
 }
-

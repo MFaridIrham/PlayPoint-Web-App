@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/index.html</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/util/Koneksi.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/model/Pelanggan.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/data/DatabasePelanggan.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/data_pelanggan.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/input_pelanggan.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_tambah.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_hapus.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/edit_pelanggan.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_edit.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/model/GameItem.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/data/DatabaseItem.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/data_item.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/input_item.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_tambah_item.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_hapus_item.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_edit_item.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/edit_item.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/model/Transaksi.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/data/DatabaseTransaksi.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/input_transaksi.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_transaksi.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/data_transaksi.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_pengembalian.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/src/java/com/playpoint/data/DatabaseAdmin.java</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/login.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/proses_login.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/logout.jsp</file>
+            <file>file:/C:/Users/user/OneDrive/Documents/NetBeansProjects/PLAYPOINT_WEB/web/WEB-INF/web.xml</file>
+        </group>
+    </open-files>
+</project-private>

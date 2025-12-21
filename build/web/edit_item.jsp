@@ -4,7 +4,7 @@
 <%
     String idStr = request.getParameter("id");
     DatabaseItem db = new DatabaseItem();
-    GameItem item = db.getItemById(Integer.parseInt(idStr));
+    GameItem item = db.cariItem(Integer.parseInt(idStr));
 %>
 <!DOCTYPE html>
 <html>

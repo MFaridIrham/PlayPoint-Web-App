@@ -89,7 +89,7 @@
                         <% 
                             // Logika Java Mengambil Data
                             DatabasePelanggan db = new DatabasePelanggan();
-                            List<Pelanggan> list = db.getAllPelanggan();
+                            List<Pelanggan> list = db.getAll();
                             for(Pelanggan p : list) {
                         %>
                         <tr>

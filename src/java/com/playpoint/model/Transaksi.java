@@ -1,12 +1,13 @@
 package com.playpoint.model;
 import java.sql.Date;
 
-public class Transaksi {
-    private int id;
+// Menambahkan 'extends BaseEntity' = Menerapkan Inheritance
+public class Transaksi extends BaseEntity {
+    // atribut 'id' SUDAH DIHAPUS karena sudah dapet warisan dari BaseEntity
     private int idPelanggan;
     private int idItem;
-    private String namaPelanggan; // Helper untuk tampilan
-    private String namaItem;      // Helper untuk tampilan
+    private String namaPelanggan; 
+    private String namaItem;      
     private Date tanggalSewa;
     private int lamaSewa;
     private double totalBiaya;
@@ -15,9 +16,7 @@ public class Transaksi {
     // Constructor Kosong
     public Transaksi() {}
 
-    // Getter Setter Lengkap (Generate pakai Alt+Insert kalau mau cepat)
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    // Getter Setter Lengkap (getId dan setId tidak perlu ditulis lagi)
 
     public int getIdPelanggan() { return idPelanggan; }
     public void setIdPelanggan(int idPelanggan) { this.idPelanggan = idPelanggan; }

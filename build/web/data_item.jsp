@@ -101,7 +101,7 @@
                         <%
                             // Init Database & Formatter
                             DatabaseItem db = new DatabaseItem();
-                            List<GameItem> list = db.getAllItems();
+                            List<GameItem> list = db.getAll();
                             NumberFormat rp = NumberFormat.getCurrencyInstance(new Locale("id", "ID"));
 
                             for(GameItem item : list) {

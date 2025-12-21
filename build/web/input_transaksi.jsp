@@ -132,7 +132,7 @@
                             <option value="">-- Cari Nama Pelanggan --</option>
                             <%
                                 DatabasePelanggan dbPel = new DatabasePelanggan();
-                                for(Pelanggan p : dbPel.getAllPelanggan()) {
+                                for(Pelanggan p : dbPel.getAll()) {
                             %>
                             <option value="<%= p.getId() %>"><%= p.getNama() %></option>
                             <% } %>
@@ -146,7 +146,7 @@
                             <option value="" data-harga="0">-- Pilih Barang --</option>
                             <%
                                 DatabaseItem dbItem = new DatabaseItem();
-                                for(GameItem item : dbItem.getAllItems()) {
+                                for(GameItem item : dbItem.getAll()) {
                                     // Filter: Cuma tampilkan yang Tersedia
                                     if(item.getStatus().equals("Tersedia")) {
                             %>
