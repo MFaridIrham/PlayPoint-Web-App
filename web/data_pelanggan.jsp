@@ -16,7 +16,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
         body { background-color: #f0f2f5; color: #333; }
         .container { display: flex; min-height: 100vh; }
-        
+        /* --- Style Khusus Halaman Data Pelanggan --- */
         /* SIDEBAR (Menu Kiri) */
         .sidebar { width: 250px; background: linear-gradient(180deg, #2c3e50, #000000); color: white; padding: 20px; display: flex; flex-direction: column; position: fixed; height: 100%; }
         .brand { font-size: 24px; font-weight: bold; margin-bottom: 40px; text-align: center; letter-spacing: 1px; }
